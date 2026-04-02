@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Voice for Peace</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;600;800&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+
+<!-- Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+/* -------------------- GENERAL STYLES ---------------------- */
+body {
+    margin: 0;
+    font-family: 'Lato', sans-serif;
+    background: #f5faff;
+    color: #003049;
+    scroll-behavior: smooth;
+}
+
+h1, h2, h3 {
+    font-family: 'Montserrat', sans-serif;
+}
+
+section {
+    padding: 80px 10%;
+}
+
+.btn {
+    background: #5DAE8B;
+    padding: 12px 26px;
+    border-radius: 30px;
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    display: inline-block;
+    margin: 10px;
+    transition: 0.3s;
+}
+.btn:hover {
+    background: #3b7a61;
+}
+
+/* ------------------- HERO SECTION ----------------------- */
+.hero {
+    height: 100vh;
+    background: linear-gradient(135deg, #89CFF0 0%, #5DAE8B 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    margin-bottom: 20px;
+    font-weight: 800;
+}
+
+.hero p {
+    font-size: 1.3rem;
+}
+
+/* Floating Dove Animations */
+.dove {
+    position: absolute;
+    width: 90px;
+    opacity: 0.7;
+    animation: fly 18s linear infinite;
+}
+
+@keyframes fly {
+    0% { transform: translateX(-200px) translateY(0px); }
+    50% { transform: translateX(50vw) translateY(-80px); }
+    100% { transform: translateX(100vw) translateY(0px); }
+}
+
+/* ------------------- GLASS CARD ------------------------- */
+.card {
+    background: rgba(255, 255, 255, 0.55);
+    border-radius: 18px;
+    padding: 40px;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    margin: 30px auto;
+    max-width: 900px;
+}
+
+/* ------------------- MAP SECTION ------------------------ */
+.map-box {
+    height: 400px;
+    background: #d2ebff;
+    border-radius: 20px;
+    border: 3px dashed #89CFF0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #005f73;
+    font-size: 1.3rem;
+}
+
+/* ------------------- GALLERY ---------------------------- */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+}
+
+.gallery div {
+    background: #fff;
+    border-radius: 12px;
+    height: 220px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+/* ------------------- FOOTER ------------------------------ */
+footer {
+    background: #003049;
+    padding: 40px;
+    text-align: center;
+    color: white;
+}
+</style>
+</head>
+
+<body>
+
+<!-- ------------------ HERO SECTION ---------------------- -->
+<div class="hero" id="home">
+    <img src="https://i.ibb.co/5WKJ5DX/dove.png" class="dove" style="top:10%; left:-100px;">
+    <img src="https://i.ibb.co/5WKJ5DX/dove.png" class="dove" style="top:60%; left:-150px; animation-delay:5s;">
+
+    <div>
+        <h1>TOGETHER, WE ARE THE<br>VOICE FOR PEACE</h1>
+        <p>Let every voice become a message of peace.</p>
+        <a class="btn" href="#record">🎤 Record Your Peace Message</a>
+        <a class="btn" href="#stories">🌍 Explore Peace Stories</a>
+    </div>
+</div>
+
+<!-- ------------------ ABOUT SECTION ---------------------- -->
+<section id="about">
+    <h2>What is Voice for Peace?</h2>
+    <div class="card">
+        <h3>🕊 Our Purpose</h3>
+        <p>To bring people together and create a global chain of harmony, compassion, and understanding.</p>
+
+        <h3>🌏 Our Values</h3>
+        <ul>
+            <li>Unity</li>
+            <li>Compassion</li>
+            <li>Understanding</li>
+            <li>Global Solidarity</li>
+        </ul>
+
+        <h3>🌟 History of Peace Movements</h3>
+        <p>From Mahatma Gandhi to Martin Luther King Jr., humanity has always risen with courage.</p>
+
+        <h3>👥 Peace Leaders Gallery</h3>
+        <p>Gandhiji • Nelson Mandela • Malala • Mother Teresa • Martin Luther King Jr.</p>
+    </div>
+</section>
+
+<!-- ------------------ PEACE MAP ---------------------- -->
+<section id="map">
+    <h2>Global Peace Map</h2>
+    <p>Drop a peace pin and read real-time messages from around the world.</p>
+
+    <div class="map-box">
+        🌍 Interactive Map Placeholder  
+        <br>(Connect with Google Maps API / Mapbox + Firebase)
+    </div>
+</section>
+
+<!-- ------------------ PEACE CREATOR LAB ---------------------- -->
+<section id="creator">
+    <h2>Peace Creator Lab</h2>
+
+    <div class="card">
+        <h3>🎨 Create a Peace Poster</h3>
+        <p>Drag-and-drop tool coming soon.</p>
+    </div>
+
+    <div class="card">
+        <h3>🧠 Peace Quiz</h3>
+        <p>Find out what type of Peace Ambassador you are!</p>
+    </div>
+
+    <div class="card">
+        <h3>✍️ Write Your Peace Pledge</h3>
+        <p>A personalized certificate will be generated.</p>
+    </div>
+</section>
+
+<!-- ------------------ GALLERY ---------------------- -->
+<section id="gallery">
+    <h2>Voice Gallery</h2>
+    <p>Peace Voices • Videos • Artwork • Stories</p>
+
+    <div class="gallery">
+        <div></div><div></div><div></div><div></div>
+    </div>
+</section>
+
+<!-- ------------------ EVENTS ---------------------- -->
+<section id="events">
+    <h2>Events & Campaigns</h2>
+    <div class="card">
+        <ul>
+            <li>International Peace Day</li>
+            <li>School Peace Challenges</li>
+            <li>Global Harmony Quiz</li>
+            <li>“Unite for Peace” Monthly Activity</li>
+        </ul>
+    </div>
+</section>
+
+<!-- ------------------ CONTACT ---------------------- -->
+<section id="contact">
+    <h2>Join Us</h2>
+    <div class="card">
+        <p>Contact us | Volunteer | Newsletter</p>
+        <p>Email: peace@voiceforpeace.org</p>
+        <a href="#" class="btn">Sign Up</a>
+    </div>
+</section>
+
+<!-- ------------------ FOOTER ---------------------- -->
+<footer>
+    Voice for Peace © 2026 • Spreading Harmony Across the World
+</footer>
+
+</body>
+</html>
